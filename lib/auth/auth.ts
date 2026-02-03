@@ -7,7 +7,7 @@ import {headers} from "next/headers"
 
 
 
-const client = new MongoClient(process.env.MONGO_URI)
+const client = new MongoClient(process.env.MONGO_URI!)
 
 const db = client.db()
 export const auth = betterAuth({
